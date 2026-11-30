@@ -1,8 +1,10 @@
 # Mise — Pantry & Meal Prep Dashboard
 
+**Live demo: https://arcadiae-caelia.github.io/mise/**
+
 A self-contained, offline-capable dashboard for planning vegetarian meals around what is already in your pantry.
 
-Open `Mise - Pantry & Meal Prep.html` in any modern browser. All state is stored in that browser's `localStorage` — nothing is sent anywhere. Use **Reset demo data** in the sidebar to restore the starter pantry.
+Open `index.html` in any modern browser, or use the live demo above. All state is stored in that browser's `localStorage` — nothing is sent anywhere. Use **Reset demo data** in the sidebar to restore the starter pantry.
 
 ## What's included
 
